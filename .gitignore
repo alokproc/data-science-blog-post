@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.DS_Store
+data/survey_results_public_2024.csv
