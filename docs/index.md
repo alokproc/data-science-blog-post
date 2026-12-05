@@ -1,5 +1,7 @@
-# Does Using AI Actually Lower Developer Pay? Inside 21,782 Developer Salaries
-
+---
+layout: post
+title: "Does Using AI Actually Lower Developer Pay? Inside 21,782 Developer Salaries"
+---
 ![Global Developer Compensation Landscape](images/cover_salary_landscape.png)
 
 If you have ever wondered how much location, experience, or AI coding tools truly affect what software developers earn, the numbers hold a few surprises.
