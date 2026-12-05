@@ -30,7 +30,7 @@ At first glance, developers using AI tools report a global median salary of **$6
 
 Digging deeper reveals **Simpson's Paradox**. Globally, AI users tend to be earlier in their careers (median **7 years** of professional coding vs. **10 years** for non-users) and concentrated in lower-wage markets.
 
-Within the United States (4,590 developers), the gap reverses: AI adopters earn a **$145,000** median versus **$140,000** for non-users.
+Within the United States (4,011 developers who either use AI or don't plan to), the gap reverses: AI adopters earn a **$145,000** median versus **$140,000** for non-users.
 
 ---
 
@@ -38,7 +38,7 @@ Within the United States (4,590 developers), the gap reverses: AI adopters earn 
 
 ![Model Accuracy and Actual vs Predicted Salaries](images/q3_model_evaluation.png)
 
-A predictive model built from survey profiles cuts typical prediction error by nearly **39%** compared with guessing the market median—lowering average error from **$45,359** to **$27,583** per year (`R² = 0.55`).
+A predictive model built from survey profiles cuts typical prediction error by nearly **39%** compared with guessing the market median—lowering average error from **$45,359** to **$27,583** per year. It explains about **55%** of the differences in pay between developers.
 
 Unmeasured factors such as equity grants, employer tier, and city living costs explain the remaining gap.
 
